@@ -1,5 +1,5 @@
-title: ECEN 248 Pages Test
-description: Sandbox for the ECEN 248 lab help site
+title: ECEN 248 Possible Issues
+description: Troubleshooting for possible issues students may encounter in the lab
 remote_theme: just-the-docs/just-the-docs
 plugins:
   - jekyll-remote-theme
