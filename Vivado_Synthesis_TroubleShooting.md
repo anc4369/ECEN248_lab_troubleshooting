@@ -7,9 +7,7 @@ If you get an error when running generate bitstream saying "liscense not found",
 
 ### B) Check Messages Console 
 Open the message console (example below). If there are any errors where the file names are listed, do a quick check:
-<p align='center'>
-    <img src="images/synthesis-error-in-code.png" width = 75%>
-</p>
+<p align='center'><img src="images/synthesis-error-in-code.png" width="75%"></p>
 
 - Make sure only the desired XDC file is enabled (right click and press disable to deactivate others)
 - Make sure the **design source** you wish to simulate is set as top. (*not the testbench since we are doing synthesis, NOT simulation*)
@@ -54,9 +52,7 @@ You should have completed all the required code and simulation steps before movi
 
 Open the file explorer and find your lab project folder. Right click on the project folder and select `copy`.
 
-<p align='center'>
-    <img src="images/copying_project_folder.png" width = 75%>
-</p>
+<p align='center'><img src="images/copying_project_folder.png" width="75%"></p>
 
 ## 3. Paste your project in the `/tmp` directory
 In the file explorer, navigate to `Other Locations` -> `Computer` -> `tmp` -> `vivado_projects_<yourNetID>`. Inside of the `vivado_projects_<yourNetID>` folder, right click and select `paste`.
@@ -69,9 +65,7 @@ Navigate back to Vivado. In the top left of the screen go to `File` -> `project`
 
 Double click on the `.xpr` file to open the project. 
 
-<p align='center'>
-    <img src="images/xpr_file.png" width = 75%>
-</p>
+<p align='center'><img src="images/xpr_file.png" width="75%"></p>
 
 ## 5. Complete Synthesis Steps
 At this point you will be working in a temporary copy of your project. Complete the synthesis (generate bitstream) and Zybo Board steps as instructed in the lab manual. 

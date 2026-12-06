@@ -16,9 +16,7 @@ In the tcl console, you can try entering the following command to force Vivado t
 set_param board.repoPaths [list "/opt/coe/Xilinx/Vivado/2023.1/data/boards/board_files"]
 ```
 
-<p align='center'>
-    <img src='images/set_param_board_repo.png' width=66%>
-</p>
+<p align='center'><img src='images/set_param_board_repo.png' width="66%"></p>
 
 ## 4. Select the FPGA Equivalent Part
 Instead of trying to find the Zybo board under "Boards", try looking for he equivalent FPGA part under "Parts" as show below. Be careful to type the part *exactly* as shown.
@@ -26,6 +24,4 @@ The part ID is:
 ```
 xc7z010clg400-1
 ```
-<p align='center'>
-    <img src='images/fpga_part.png' width=66%>
-</p>
+<p align='center'><img src='images/fpga_part.png' width="66%"></p>
