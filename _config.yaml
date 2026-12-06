@@ -1,0 +1,6 @@
+title: ECEN 248 Pages Test
+description: Sandbox for the ECEN 248 lab help site
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
